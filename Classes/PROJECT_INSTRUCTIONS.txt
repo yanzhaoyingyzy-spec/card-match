@@ -1,0 +1,8 @@
+
+
+Project instructions:
+
+ - Create a new cocos2d-x C++ project using cocos command-line tools.
+ - Replace the generated 'Classes/' and 'Resources/' folders with the contents of this archive.
+ - Open the Visual Studio solution (.sln) that was created by the cocos project scaffold (usually under proj.win32) and build.
+ - If you want me to produce a full .sln/.vcxproj inside this archive, upload your target Visual Studio version and I will attempt to generate it. 

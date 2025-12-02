@@ -1,0 +1,19 @@
+
+// AppDelegate.h and AppDelegate.cpp snippets to integrate into generated project's AppDelegate
+// Insert the createWithRect and setDesignResolutionSize lines into applicationDidFinishLaunching()
+
+// In AppDelegate.cpp (inside applicationDidFinishLaunching):
+/*
+    auto director = Director::getInstance();
+    auto glview = director->getOpenGLView();
+    if(!glview) {
+        glview = GLViewImpl::createWithRect("CardMatch", Rect(0,0,1080,2080), 0.5f);
+        director->setOpenGLView(glview);
+    }
+    glview->setDesignResolutionSize(1080, 2080, ResolutionPolicy::FIXED_WIDTH);
+    // set the window size as requested:
+  
+
+  glview->setFrameSize(1080, 2080);
+*/
+
